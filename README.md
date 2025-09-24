@@ -1,0 +1,1 @@
+mi_sitio_streamlit/ ├── pages/ │ ├── pagina1.py │ ├── pagina2.py │ ├── pagina3.py │ ├── pagina4.py │ └── quienes_somos.py ├── assets/ │ ├── ingredientes.png │ ├── video.mp4 │ └── ... ├── .streamlit/ │ └── config.toml ├── homepage.py ├── requirements.txt └── README.md
